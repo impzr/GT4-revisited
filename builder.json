@@ -1,0 +1,18 @@
+{
+  "project": "GT4-revisited",
+  "platform": "ios",
+  "github": {
+    "owner": "impzr",
+    "repo": "GT4-revisited"
+  },
+  "provider": "github",
+  "codemagic": {},
+  "bitrise": {},
+  "ios": {},
+  "flutter": {
+    "watch": {}
+  },
+  "reactNative": {},
+  "kmp": {},
+  "mobai": {}
+}
