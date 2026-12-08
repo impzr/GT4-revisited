@@ -1,3 +1,9 @@
+This is an unsigned iOS build of GT4 Revisited.
+Based on the original project by matt-pulsipher: https://github.com/matt-pulsipher/GT4-revisited with no changes involved.
+
+**Important:** You need AltStore, Sideloadly, or LiveContainer to install this on your iPhone/iPad. It is NOT signed, so it won't install directly.
+
+
 # GT4 Revisited
 
 A reimplementation of Gran Turismo 4 for modern platforms, built on
