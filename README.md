@@ -1,8 +1,10 @@
-This is an unsigned iOS build of GT4 Revisited.
+This is an unsigned iOS build of GT4 Revisited
 Based on the original project by matt-pulsipher: https://github.com/matt-pulsipher/GT4-revisited with no changes involved.
+Compiled automatically via GitHub Actions (`macos-15-intel` runner) using CMake and Xcode.
+The build is completely unsigned. You must use a sideloading tool like **AltStore**, **SideClone**, **Sideloadly**, or **LiveContainer** to sign and install this IPA on your device using your own Apple ID. Note that with a free Apple ID, the app will need to be re-signed every 7 days.
 
-**Important:** You need AltStore, Sideloadly, or LiveContainer to install this on your iPhone/iPad. It is NOT signed, so it won't install directly.
-
+*Disclaimer: This package contains no copyrighted game assets. You must use your own legally obtained Gran Turismo 4 disc image (.iso) to play
+__________________________________
 
 # GT4 Revisited
 
