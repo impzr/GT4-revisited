@@ -871,8 +871,8 @@ jobs:
 
       - name: Build unsigned app
         run: |
-          cmake --build build-ios --config Release --target gt4r -- \
-            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO --verbose
+          cmake --build build-ios --config Release --verbose --target gt4r -- \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO
 
       - name: Package IPA
         run: |
